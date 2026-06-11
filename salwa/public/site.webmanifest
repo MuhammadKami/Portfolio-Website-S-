@@ -1,0 +1,24 @@
+{
+  "name": "Salwa Sheikh — Electronics Engineer",
+  "short_name": "Salwa Sheikh",
+  "description": "Electronics Engineer portfolio — circuit design, embedded systems, and avionics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/Salwa.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
